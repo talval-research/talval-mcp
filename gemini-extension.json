@@ -1,0 +1,11 @@
+{
+  "name": "talval",
+  "version": "1.0.0",
+  "description": "Value-investing research on 1,700+ US and European listed companies: valuation verdicts, fair-value estimates, quality and safety scores, screens and superinvestor 13F portfolios. Hosted, read-only, no API key.",
+  "mcpServers": {
+    "talval": {
+      "httpUrl": "https://talval.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

@@ -95,6 +95,16 @@ claude mcp add --transport http talval https://talval.com/mcp
 }
 ```
 
+### Gemini CLI
+
+This repository is also a Gemini CLI extension ([`gemini-extension.json`](gemini-extension.json)):
+
+```bash
+gemini extensions install https://github.com/talval-research/talval-mcp
+```
+
+It adds the server and a short [`GEMINI.md`](GEMINI.md) with how to use the tools.
+
 ### Anything else
 
 Streamable HTTP at `https://talval.com/mcp`. The server card is published at
